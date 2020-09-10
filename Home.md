@@ -4,4 +4,4 @@ Welcome to the simccs-maptool wiki!
 
 `[Click here](wiki/`Build Tool: Case`)`
 
-[`wiki/Build Tool: Case`](wiki/Build Tool: Case)
+[`wiki/Build Tool: Case`](wiki/Build Tool: Case)  
