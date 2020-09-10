@@ -18,7 +18,7 @@ Maptool
     Sinks
         [DataID]
     CostSurfaces
-    	[DataID]
+        [DataID]
     Data
         [DataID, Location|URL, Style, BBOX]
     BBOX
@@ -73,6 +73,6 @@ Cost surface is not used at this time.
 
 ## Launch the map tool with a case
 
-URL: site/case\_tool?caseid=CaseID
+URL: site/casetool?caseid=CaseID
 
 Data shall be accessible through DataID
