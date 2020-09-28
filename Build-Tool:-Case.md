@@ -20,7 +20,7 @@ Maptool
     CostSurfaces
         [DataID]
     Data
-        [DataID, Location|URL, Style, BBOX]
+        [DataID, Location|URL, Style, Popup, BBOX]
     BBOX
         [LON1,LAT1,LON2,LAT2]
 ```
@@ -57,12 +57,14 @@ Cost surface is not used at this time.
                 "DataID": "source001",
                 "URL": "",
                 "Style": "",
+                "Popup": ["Name","CapCO2","TotalUnitCost"],
                 "BBOX": ""
             },
             {
                 "DataID": "sink001",
                 "URL": "",
                 "Style": "TotalUnitCost",
+                "Popup": "",
                 "BBOX": ""
             }
         ],
