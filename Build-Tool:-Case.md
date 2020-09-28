@@ -64,7 +64,7 @@ Cost surface is not used at this time.
                 "DataID": "sink001",
                 "URL": "",
                 "Style": "TotalUnitCost",
-                "Popup": "",
+                "Popup": ["Name","StorageCap","TotalUnitCost"],
                 "BBOX": ""
             }
         ],
