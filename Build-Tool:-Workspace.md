@@ -13,8 +13,8 @@ Buildtool
         [
           ScenarioID
           ScenarioTitle
-          Sources
-          Sinks
+          Selected Sources
+          Selected Sinks
           Parameters [Capital_Recovery_Rate,Project_Period,Capture_Target]
           Experiments [Name, URL, State, Result]
         ]
