@@ -7,16 +7,15 @@ Workspace Name
 Description
 Editing History
     [User, Comments, Time]
-Buildtool
-    CaseID
-    Scenarios
-        [
-          ScenarioID
-          ScenarioTitle
-          Selected Sources
-          Selected Sinks
-          Parameters [Capital_Recovery_Rate,Project_Period,Capture_Target]
-          Experiments [Name, URL, State, Result]
-        ]
+CaseID
+Scenarios
+    [
+      ScenarioID
+      ScenarioTitle
+      Sources
+      Sinks
+      Parameters [Capital_Recovery_Rate,Project_Period,Capture_Target]
+      Experiments [ExperimentID, ExperimentName, ExperimentParameters,ExperimentURL, ExperimentState, ExperimentResult]
+    ]
 ```
 ### A simple testing workspace
