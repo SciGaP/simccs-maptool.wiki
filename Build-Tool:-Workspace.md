@@ -23,6 +23,7 @@ Scenarios
 {
   "Name": "simpleworkspace",
   "Descripton": "for debugging purpose",
+  "Time": "3/15/2021, 9:07:44 AM",
   "CaseID": "123test",
   "Scenarios": [
     {
