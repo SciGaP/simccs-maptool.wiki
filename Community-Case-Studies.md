@@ -1,5 +1,5 @@
 ### A Community Case
-A community case (scenario) is defined by a summary.json, all the data are in geojson format.  
+A community case (scenario) is defined by a **summary.json**, all the data are in **geojson** format.  
 
 **summary.json**
 ```json
@@ -39,6 +39,19 @@ A community case (scenario) is defined by a summary.json, all the data are in ge
 }
 ```
 
+**simccs-maptool/simccs_maptool/static/Scenarios/SoutheastUS**  
+```
+.
+├── SoutheastUS_Network.geojson
+├── input_sink.geojson
+├── input_source.geojson
+├── result_network_110MTyr.geojson
+├── result_network_50MTyr.geojson
+├── result_network_5MTyr.geojson
+├── result_sink.geojson
+├── result_source.geojson
+└── summary.json
+```
 
 ![A community case](https://user-images.githubusercontent.com/6643873/155027430-89ec149f-f77d-41da-8a6c-32d82517c9ab.JPG)
 
