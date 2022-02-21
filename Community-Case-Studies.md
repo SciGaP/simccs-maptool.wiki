@@ -1,5 +1,7 @@
 ### A Community Case
-A community case (scenario) is defined by a summary.json, all the data are in geojson format.
+A community case (scenario) is defined by a summary.json, all the data are in geojson format.  
+
+**summary.json**
 ```json
 {
 	"title": "Southeast US 2012",
