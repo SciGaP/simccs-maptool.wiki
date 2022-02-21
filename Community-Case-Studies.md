@@ -59,7 +59,7 @@ A community case (scenario) is defined by a **summary.json**, all the data are i
 1. Generate required input/output and results in geojson format
 2. Create a summary file, fill the necessary fields, such as "title","dataset-id", "dataset-dirname"
 3. Add the new case to index.html:   
-* 3.1 add a new button to div id="case_studies_menu"  
+* 3.1 add a new button to **div id="case_studies_menu"**  
 ```html
 <div class="dropdown-menu" id="case_studies_menu" aria-labelledby="dropdownMenuButton">
     <button class="dropdown-item" value="Southeast_US_2012" onclick="case_studies(this.value)">Southeast US 2012</button>
@@ -70,7 +70,7 @@ A community case (scenario) is defined by a **summary.json**, all the data are i
     <button class="dropdown-item" value="OrdosBasin_2014_10" onclick="case_studies(this.value)">Ordos Basin 2014</button>   
 </div>
 ```   
-* 3.2 add a entry to function case_studies  
+* 3.2 add a entry to **function case_studies**  
 ```javascript
 switch (val) {
     case "Southeast_US_2012":
