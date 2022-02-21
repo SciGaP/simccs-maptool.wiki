@@ -59,3 +59,4 @@ A community case (scenario) is defined by a **summary.json**, all the data are i
 1. Generate required input/output and results in geojson format
 2. Create a summary file, fill the necessary fields, such as "title","dataset-id", "dataset-dirname"
 3. Add the new case to index.html 
+
