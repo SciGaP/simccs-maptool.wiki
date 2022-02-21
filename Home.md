@@ -1,4 +1,8 @@
-Welcome to the simccs-maptool wiki!
+# Welcome to the SimCCS-maptool wiki!
 
-[[Home]]
+### Map Tool  
+
+### Build Tool
+[[Build Tool: Case]]  
+[[Build Tool: Workspace]]
 
