@@ -55,3 +55,7 @@ A community case (scenario) is defined by a **summary.json**, all the data are i
 
 ![A community case](https://user-images.githubusercontent.com/6643873/155027430-89ec149f-f77d-41da-8a6c-32d82517c9ab.JPG)
 
+### Steps to add a community case
+1. Generate required input/output and results in geojson format
+2. Create a summary file, fill the necessary fields, such as "title","dataset-id", "dataset-dirname"
+3. Add the new case to index.html 
