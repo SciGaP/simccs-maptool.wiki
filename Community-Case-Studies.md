@@ -58,5 +58,67 @@ A community case (scenario) is defined by a **summary.json**, all the data are i
 ### Steps to add a community case
 1. Generate required input/output and results in geojson format
 2. Create a summary file, fill the necessary fields, such as "title","dataset-id", "dataset-dirname"
-3. Add the new case to index.html 
+3. Add the new case to index.html:   
+* 3.1 add a new button to div id="case_studies_menu"  
+```html
+<div class="dropdown-menu" id="case_studies_menu" aria-labelledby="dropdownMenuButton">
+    <button class="dropdown-item" value="Southeast_US_2012" onclick="case_studies(this.value)">Southeast US 2012</button>
+    <button class="dropdown-item" value="Midwest_2011_3" onclick="case_studies(this.value)">Midwest 2011</button>
+    <button class="dropdown-item" value="GulfCoast_2013_4" onclick="case_studies(this.value)">GulfCoast 2013</button>   
+    <button class="dropdown-item" value="TexasPanhandle_2011_5" onclick="case_studies(this.value)">Texas Panhandle 2011</button>   
+    <button class="dropdown-item" value="IllinoisBasin_2015_11" onclick="case_studies(this.value)">Illinois Basin 2015</button>   
+    <button class="dropdown-item" value="OrdosBasin_2014_10" onclick="case_studies(this.value)">Ordos Basin 2014</button>   
+</div>
+```   
+* 3.2 add a entry to function case_studies  
+```javascript
+switch (val) {
+    case "Southeast_US_2012":
+          $( "#case_studies_title" ).text("Southeast US 2012");
+           case_folder = "SoutheastUS";
+           summary_json = "summary.json";
+          display_case_study(case_folder, summary_json);
+          //pan to a location for better view
+          map.setView([32.2611,-86.08615],7);
+          break;
+    case "Midwest_2011_3":
+          $( "#case_studies_title" ).text("Midwest 2011");
+          case_folder = "3_2011_Midwest";
+          summary_json = "summary.json";
+          display_case_study(case_folder, summary_json);
+          map.setView([40.0,-84.29],7);
+          break;
+    case "GulfCoast_2013_4":
+          $( "#case_studies_title" ).text("GulfCoast 2013");
+          case_folder = "4_2013_GulfCoast";
+          summary_json = "summary.json";
+          display_case_study(case_folder, summary_json);
+          map.setView([32.89,-95.69],7);
+          break;
+    case "TexasPanhandle_2011_5":
+          $( "#case_studies_title" ).text("Texas Panhandle 2011");
+          case_folder = "5_2011_TexasPanhandle";
+          summary_json = "summary.json";
+          display_case_study(case_folder, summary_json);
+          map.setView([35.038,-101.85],8);
+          break;
+    case "IllinoisBasin_2015_11":
+          $( "#case_studies_title" ).text("Illinois Basin 2015");
+          case_folder = "11_2015_IllinoisBasin";
+          summary_json = "summary.json";
+          display_case_study(case_folder, summary_json);
+          map.setView([38.385,-87.822],9);
+          break;
+    case "OrdosBasin_2014_10":
+          $( "#case_studies_title" ).text("Ordos Basin 2014");
+          case_folder = "10_2014_OrdosBasin";
+          summary_json = "summary.json";
+          display_case_study(case_folder, summary_json);
+          map.setView([37.87,109.20],7);
+          break;
+    default:
+          return;
+}
+```
+ 
 
