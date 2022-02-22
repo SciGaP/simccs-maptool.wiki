@@ -2,6 +2,7 @@
 
 ### Map Tool  
 [[Community Case Studies]]  
+[[GeoServer Setup]]
 
 ### Build Tool
 [[Build Tool: Case]]  
