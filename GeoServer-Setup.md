@@ -179,7 +179,15 @@ SLD file for Sources_082819_SimCCS_Format:
               <ogc:Literal>Iron/steel</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
-          <se:PointSymbolizer>
+          <se:PointSymbolizer>var source_all_test_layer_1 = L.tileLayer.betterWms("https://simccs.org/geoserver/SimCCS/ows?", {
+    //layers: 'SimCCS_Sources_Snapper',
+    layers: 'Sources_082819_SimCCS_Format',
+    format: 'image/png',
+    transparent: true,
+    attribution: "SimCCS",
+    propertyName: 'Name,Type,Total_CO2_',
+    zIndex: 99
+});
             <se:Graphic>
               <se:Mark>
                 <se:WellKnownName>circle</se:WellKnownName>
@@ -366,3 +374,17 @@ content.ftl for Sources_082819_SimCCS_Format:
 </ul>
 ```
 ![simccs_popup](https://user-images.githubusercontent.com/6643873/155160234-f43a3d62-4505-4cd2-9218-ce00cc38e9da.png)
+
+**!Notes** the field names have to be declared in "propertyName" of the layer definition in simccs_maptool/static/js/leafletMap.js.  
+```javascript
+    layers: 'Sources_082819_SimCCS_Format',
+    format: 'image/png',
+    transparent: true,
+    attribution: "SimCCS",
+    propertyName: 'Name,Type,Total_CO2_',
+```  
+### Update the sources/sinks
+1. Replace the shape file in geoserver.
+2. Update SLD and content.ftl if necessary.
+3. Update the layer definition in leafletMap.js.
+4. Update the legend if SLD is changed.
