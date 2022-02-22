@@ -125,7 +125,7 @@ SLD file for Sources_082819_SimCCS_Format:
             <ogc:PropertyIsEqualTo>
               <ogc:PropertyName>Type</ogc:PropertyName>
               <ogc:Literal>Electricity (Gas)</ogc:Literal>
-            </ogc:PropertyIsEqualTo>
+            </ogc:PropertyIsEqualTo>conte
           </ogc:Filter>
           <se:PointSymbolizer>
             <se:Graphic>
@@ -228,7 +228,7 @@ SLD file for Sources_082819_SimCCS_Format:
           <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
             <ogc:PropertyIsEqualTo>
               <ogc:PropertyName>Type</ogc:PropertyName>
-              <ogc:Literal>Pulp, paperboard, and saw mills</ogc:Literal>
+              <ogc:Literal>Pulp, paperboard, and saw mills</ogc:Litconteeral>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
           <se:PointSymbolizer>
@@ -254,6 +254,115 @@ SLD file for Sources_082819_SimCCS_Format:
 The legend generated:  
 ![simccs-sources-legend](https://user-images.githubusercontent.com/6643873/155158395-ae68e5f4-8c09-4747-b8d4-4f186f934807.png)
 
+SLD file for SCO2T_National_v1_10k_rounded. 
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<StyledLayerDescriptor xmlns="http://www.opengis.net/sld" xmlns:ogc="http://www.opengis.net/ogc" xsi:schemaLocation="http://www.opengis.net/sld http://schemas.opengis.net/sld/1.1.0/StyledLayerDescriptor.xsd" xmlns:se="http://www.opengis.net/se" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1.0">
+  <NamedLayer>
+    <se:Name>SCO2T_National_v1_10K SCO2T_National_v1_LowCost_10K</se:Name>
+    <UserStyle>
+      <se:Name>SCO2T_National_v1_10K SCO2T_National_v1_LowCost_10K</se:Name>
+      <se:FeatureTypeStyle>
+        <se:Rule>
+          <se:Name>0 - 5</se:Name>
+          <se:Description>
+            <se:Title>0 - 5</se:Title>
+          </se:Description>
+          <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
+            <ogc:And>
+              <ogc:PropertyIsGreaterThanOrEqualTo>
+                <ogc:PropertyName>varOM_d_tC</ogc:PropertyName>
+                <ogc:Literal>0</ogc:Literal>
+              </ogc:PropertyIsGreaterThanOrEqualTo>
+              <ogc:PropertyIsLessThanOrEqualTo>
+                <ogc:PropertyName>varOM_d_tC</ogc:PropertyName>
+                <ogc:Literal>5</ogc:Literal>
+              </ogc:PropertyIsLessThanOrEqualTo>
+            </ogc:And>
+          </ogc:Filter>
+          <se:PolygonSymbolizer>
+            <se:Fill>
+              <se:SvgParameter name="fill">#33a02c</se:SvgParameter>
+            </se:Fill>
+            <se:Stroke>
+              <se:SvgParameter name="stroke">#232323</se:SvgParameter>
+              <se:SvgParameter name="stroke-width">1</se:SvgParameter>
+              <se:SvgParameter name="stroke-linejoin">bevel</se:SvgParameter>
+            </se:Stroke>
+          </se:PolygonSymbolizer>
+        </se:Rule>
+        <se:Rule>
+          <se:Name>5 - 25</se:Name>
+          <se:Description>
+            <se:Title>5 - 25</se:Title>
+          </se:Description>
+          <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
+            <ogc:And>
+              <ogc:PropertyIsGreaterThan>
+                <ogc:PropertyName>varOM_d_tC</ogc:PropertyName>
+                <ogc:Literal>5</ogc:Literal>
+              </ogc:PropertyIsGreaterThan>
+              <ogc:PropertyIsLessThanOrEqualTo>
+                <ogc:PropertyName>varOM_d_tC</ogc:PropertyName>
+                <ogc:Literal>25</ogc:Literal>
+              </ogc:PropertyIsLessThanOrEqualTo>
+            </ogc:And>
+          </ogc:Filter>
+          <se:PolygonSymbolizer>
+            <se:Fill>
+              <se:SvgParameter name="fill">#fdff00</se:SvgParameter>
+            </se:Fill>
+            <se:Stroke>
+              <se:SvgParameter name="stroke">#232323</se:SvgParameter>
+              <se:SvgParameter name="stroke-width">1</se:SvgParameter>
+              <se:SvgParameter name="stroke-linejoin">bevel</se:SvgParameter>
+            </se:Stroke>
+          </se:PolygonSymbolizer>
+        </se:Rule>
+        <se:Rule>
+          <se:Name>> 25</se:Name>
+          <se:Description>
+            <se:Title>> 25</se:Title>
+          </se:Description>
+          <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
+            <ogc:And>
+              <ogc:PropertyIsGreaterThan>
+                <ogc:PropertyName>varOM_d_tC</ogc:PropertyName>
+                <ogc:Literal>25</ogc:Literal>
+              </ogc:PropertyIsGreaterThan>
+              <ogc:PropertyIsLessThanOrEqualTo>
+                <ogc:PropertyName>varOM_d_tC</ogc:PropertyName>
+                <ogc:Literal>228.82028199999999174</ogc:Literal>
+              </ogc:PropertyIsLessThanOrEqualTo>
+            </ogc:And>
+          </ogc:Filter>
+          <se:PolygonSymbolizer>
+            <se:Fill>
+              <se:SvgParameter name="fill">#ff0000</se:SvgParameter>
+            </se:Fill>
+            <se:Stroke>
+              <se:SvgParameter name="stroke">#232323</se:SvgParameter>
+              <se:SvgParameter name="stroke-width">1</se:SvgParameter>
+              <se:SvgParameter name="stroke-linejoin">bevel</se:SvgParameter>
+            </se:Stroke>
+          </se:PolygonSymbolizer>
+        </se:Rule>
+      </se:FeatureTypeStyle>
+    </UserStyle>
+  </NamedLayer>
+</StyledLayerDescriptor>
+```
 ### Popup Contents
 Popup contents is also defined in GeoServer with [HTML output format](https://docs.geoserver.org/latest/en/user/tutorials/GetFeatureInfo/html.html).
 
+content.ftl for Sources_082819_SimCCS_Format: 
+```xml
+<ul style="list-style-type:none;">
+<#list features as feature>
+  <li>Name:<b>${feature.Name.value}</b></li>
+  <li>Type:<b>${feature.Type.value}</b></li>
+  <li>Total_CO2:<b>${feature.Total_CO2_.value}</b></li>
+</#list>
+</ul>
+```
+![simccs_popup](https://user-images.githubusercontent.com/6643873/155160234-f43a3d62-4505-4cd2-9218-ce00cc38e9da.png)
