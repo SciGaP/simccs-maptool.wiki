@@ -3,7 +3,7 @@
 ### Map Tool  
 [[Community Case Studies]]  
 [[GeoServer Setup]]   
-[[Data Query]]
+[[Data Query]]  
 [[Maptool Workflow]]  
 ### Build Tool
 [[Build Tool: Case]]  
